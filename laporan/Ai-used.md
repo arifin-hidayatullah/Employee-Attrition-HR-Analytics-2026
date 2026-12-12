@@ -7,6 +7,7 @@ Dokumen ini mencatat penggunaan alat bantu AI/LLM selama pengerjaan tugas UTS Ma
 | Nama | Akun GitHub |
 | :--- | :--- |
 | Muhamad Arifin Hidayatullah | `arifinhidayatullah-ops` |
+| Muhammad Andreana Yusuf | `Andreana-yusuf` |
 
 *(Catatan: Tambahkan atau sesuaikan kolom NIM/anggota kelompok jika diperlukan sesuai format kelas)*
 
