@@ -16,3 +16,6 @@ Proyek eksperimen *Machine Learning* untuk memprediksi potensi karyawan mengundu
 - **Logistic Regression (Terbaik):** ROC-AUC `0.8071` | Recall `0.7039` | F1-Score `0.4791`
 - **Gradient Boosting:** ROC-AUC `0.7873` | Accuracy `0.8370`
 - **Random Forest:** ROC-AUC `0.7813` | Accuracy `0.8260`
+
+## Paper Rujukan
+- Raza, A., Munir, K., Almutairi, M., Younas, F., & Fareed, M. M. S. (2022). *Predicting Employee Attrition Using Machine Learning Approaches*. Applied Sciences, 12(13), 6424. https://doi.org/10.3390/app12136424
