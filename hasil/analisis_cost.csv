@@ -1,0 +1,2 @@
+True_Positive,False_Positive,False_Negative,True_Negative,Biaya_FP_Satuan,Biaya_FN_Satuan,Total_Cost_Model,Total_Cost_Tanpa_Model,Penghematan_Persen
+126,221,53,600,1,10,751,1790,58.04

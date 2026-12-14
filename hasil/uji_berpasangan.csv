@@ -1,0 +1,2 @@
+Perbandingan,Mean_AUC_LR,Mean_AUC_RF,t_statistic,p_value,Signifikan_alpha_0.05
+Logistic Regression vs Random Forest,0.7628,0.7592,0.5725,0.5976,False
